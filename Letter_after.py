@@ -1,26 +1,6 @@
 from numpy import random
 
-
-def print_help():
-    print("Enter \"help\" for help")
-    print("Enter \"quit\" to quit")
-    print("Enter \"score\" to display you score")
-    print("Enter \"yikes\" to display letter where you didn't knew the next")
-
-
-def print_failed_chars(failed_chars):
-    failed_chars.sort()  # a b c c d
-    i = 0
-    occurrence_counter = 1
-    while i < len(failed_chars):
-        if (i + 1) >= len(failed_chars):
-            print(f"{failed_chars[i]}: {occurrence_counter}")
-        elif failed_chars[i] != failed_chars[i + 1]:
-            print(f"{failed_chars[i]}: {occurrence_counter}")
-            occurrence_counter = 1
-        else:
-            occurrence_counter += 1
-        i += 1
+from Utility import print_help, print_failed_chars
 
 
 def letter_after_game():
@@ -29,7 +9,9 @@ def letter_after_game():
     random.seed(2021)
     failed_chars = []
     while True:
-        number = random.randint(24)  # Because the last letter should be "Y", because there is nothing after "z"
+        number = random.randint(
+            24
+        )  # Because the last letter should be "Y", because there is nothing after "z"
         letter = 65 + number
         while True:
             guess = str(input(f"After {chr(letter)} comes: "))
