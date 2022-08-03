@@ -16,7 +16,7 @@ A short project to improve alphabet knowledge lol.
 
 * Bug bei return value wenn man bei game 3 quit eingibt
 
-* User soll selber seed entscheiden koennen (das halt nid imemr gleiche reihenfolge ist des is bad lol)
+* User soll selber seed entscheiden koennen (das halt nid imemr gleiche reihenfolge ist des is bad lol, bzw immer random machen ausser man startet in test mode somehow xD)
 
 
   
