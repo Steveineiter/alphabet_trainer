@@ -49,7 +49,6 @@ def handle_input(first_letter: chr, second_letter: chr, score, failed_chars):
             print("Yes correct, nice! :)")
             return CORRECT_GUESS
         else:
-            # Map mit buchstabe und wieoft gefailed warad cool.
             print(f"Unluck, {chr(lower_letter)} would be first.")
             failed_chars.append(chr(lower_letter))
             return WRONG_GUESS

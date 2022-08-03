@@ -6,12 +6,11 @@ from Utility import print_help, print_failed_chars
 def letter_after_game():
     print_help()
     score = 0
-    random.seed(2021)
+    random.seed(42)
     failed_chars = []
     while True:
-        number = random.randint(
-            24
-        )  # Because the last letter should be "Y", because there is nothing after "z"
+        # Because the last letter should be "Y", because there is nothing after "Z"
+        number = random.randint(24)
         letter = 65 + number
         while True:
             guess = str(input(f"After {chr(letter)} comes: "))
@@ -30,8 +29,9 @@ def letter_after_game():
                 break
             else:
                 score -= 1
-                # Map mit buchstabe und wieoft gefailed warad cool.
+                print(f"Unluck, {chr(letter + 1)} would be the right answer.")
                 failed_chars.append(chr(letter))
+                break
 
         if guess == "QUIT":
             break
