@@ -14,5 +14,9 @@ A short project to improve alphabet knowledge lol.
 
 * Input with GUI
 
+* Bug bei return value wenn man bei game 3 quit eingibt
+
+* User soll selber seed entscheiden koennen
+
 
   
