@@ -3,10 +3,10 @@ from numpy import random
 from Utility import print_help, print_failed_chars
 
 
-def letter_after_game():
+def letter_after_game(random_seed: int):
     print_help()
     score = 0
-    random.seed(42)
+    random.seed(random_seed)
     failed_chars = []
     while True:
         # Because the last letter should be "Y", because there is nothing after "Z"

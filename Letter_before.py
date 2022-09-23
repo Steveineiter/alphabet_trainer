@@ -3,10 +3,10 @@ from numpy import random
 from Utility import print_help, print_failed_chars
 
 
-def letter_before_game():
+def letter_before_game(random_seed: int):
     print_help()
     score = 0
-    random.seed(69_420)
+    random.seed(random_seed)
     failed_chars = []
     while True:
         # Because the first letter should be "B", because there is nothing before "A"

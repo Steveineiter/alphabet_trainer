@@ -8,14 +8,13 @@ CORRECT_GUESS = 3
 WRONG_GUESS = -1
 
 
-def letter_shuffled_game():
-    random.seed(2021)
+def letter_shuffled_game(random_seed: int):
+    random.seed(random_seed)
     print_help()
 
     score = 0
-    return_value = 1
     failed_chars = []
-    while return_value != QUIT_GAME:
+    while True:
         first_number, second_number = (
             random.randint(25),
             random.randint(25),
@@ -26,6 +25,8 @@ def letter_shuffled_game():
         first_letter = 65 + first_number
         second_letter = 65 + second_number
         return_value = handle_input(first_letter, second_letter, score, failed_chars)
+        if return_value == QUIT_GAME:
+            break
         score += return_value
 
 
@@ -53,5 +54,5 @@ def handle_input(first_letter: chr, second_letter: chr, score, failed_chars):
             failed_chars.append(chr(lower_letter))
             return WRONG_GUESS
 
-        if user_input == "QUIT":
-            return QUIT_GAME
+    if user_input == "QUIT":
+        return QUIT_GAME
