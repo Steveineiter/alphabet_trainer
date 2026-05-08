@@ -1,7 +1,6 @@
 # Alphabet_trainer
 A short project to improve alphabet knowledge lol.
 
-#
 ## Venv setup: 
 ```virtualenv .env && source .env/bin/activate && pip install -r requirements.txt```
 
