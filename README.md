@@ -5,6 +5,7 @@ A short project to improve alphabet knowledge lol.
 ```virtualenv .env && source .env/bin/activate && pip install -r requirements.txt```
 
 
+## 
 ## Alphabet
 01 A \
 02 B \
